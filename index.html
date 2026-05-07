@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <meta name="description"
+        content="Awangarda Burger & More - najlepsze smash burgery w Jaworznie. Autorskie burgery, świeże składniki, unikalne smaki.">
+    <title>Awangarda Burger &amp; More | Jaworzno</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    <style>
+        /* ===== LOGO Z PNG ===== */
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-decoration: none;
+        }
+        .logo-bull-img {
+            height: 52px;
+            width: auto;
+            display: block;
+            flex-shrink: 0;
+            mix-blend-mode: screen;
+        }
+        .logo-text-group {
+            display: flex;
+            flex-direction: column;
+            line-height: 1.2;
+        }
+        .logo-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 17px;
+            font-weight: 900;
+            letter-spacing: 4px;
+            color: #fff;
+            white-space: nowrap;
+        }
+        .logo-sub {
+            font-family: 'Inter', sans-serif;
+            font-size: 8px;
+            letter-spacing: 2.5px;
+            color: #c8a864;
+            white-space: nowrap;
+        }
+
+        /* ===== HERO LOGO ===== */
+        .hero-logo {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 8px;
+        }
+        .hero-bull-img {
+            width: 120px;
+            height: auto;
+            display: block;
+            filter: drop-shadow(0 0 24px rgba(200,168,100,0.35));
+            mix-blend-mode: screen;
+        }
+        .hero-logo-name {
+            font-family: 'Playfair Display', serif;
+            font-size: 30px;
+            font-weight: 900;
+            letter-spacing: 8px;
+            color: #fff;
+            margin: 0;
+        }
+        .hero-logo-sub {
+            font-family: 'Inter', sans-serif;
+            font-size: 12px;
+            letter-spacing: 5px;
+            color: #c8a864;
+            margin: 0;
+        }
+        .hero-logo-dots {
+            display: flex;
+            gap: 8px;
+            margin-top: 4px;
+        }
+        .hero-logo-dots span {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: #c8a864;
+            display: block;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header" id="header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="images/logo-bull.png" alt="Awangarda Bull" class="logo-bull-img">
+                <div class="logo-text-group">
+                    <span class="logo-name">AWANGARDA</span>
+                    <span class="logo-sub">&#8212; Burger &amp; More &#8212;</span>
+                </div>
+            </a>
+            <nav class="nav">
+                <a href="#menu">Menu</a>
+                <a href="#about">O Nas</a>
+                <a href="#reviews">Opinie</a>
+                <a href="#contact">Kontakt</a>
+            </nav>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MOBILE NAV -->
+    <nav class="mobile-nav" id="mobile-nav">
+        <a href="#menu">Menu</a>
+        <a href="#about">O Nas</a>
+        <a href="#reviews">Opinie</a>
+        <a href="#contact">Kontakt</a>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-content">
+            <div class="hero-logo">
+                <img src="images/logo-bull.png" alt="Awangarda Bull" class="hero-bull-img">
+                <p class="hero-logo-name">AWANGARDA</p>
+                <p class="hero-logo-sub">&#8212; Burger &amp; More &#8212;</p>
+                <div class="hero-logo-dots">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+            <h1>Awangarda Burger</h1>
+            <p class="tagline">Smash Burgery &bull; Jaworzno</p>
+            <div class="hero-actions">
+                <a href="#menu" class="btn btn-primary">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M3 4h18v2H3V4zm0 7h18v2H3v-2zm0 7h18v2H3v-2z" />
+                    </svg>
+                    Zobacz Menu
+                </a>
+                <a href="tel:+48000000000" class="btn btn-outline">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                        <path
+                            d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.58 1 1 0 011 1v3.6a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.6a1 1 0 011 1 11.72 11.72 0 00.58 3.66 1 1 0 01-.24 1.01l-2.32 2.12z" />
+                    </svg>
+                    Zadzwoń
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- MENU -->
+    <section class="section menu-section" id="menu">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nasze Menu</h2>
+                <div class="line"></div>
+                <p>Autorskie smash burgery przygotowywane z najświeższych składników. Każdy burger to małe dzieło
+                    sztuki.</p>
+            </div>
+
+            <div class="menu-tabs fade-in">
+                <button class="menu-tab active" data-target="tab-smash">Smash Burgery</button>
+                <button class="menu-tab" data-target="tab-premium">Specjały Awangardy</button>
+                <button class="menu-tab" data-target="tab-classic">Burgery Klasyczne</button>
+                <button class="menu-tab" data-target="tab-vege">Wegetariańskie</button>
+                <button class="menu-tab" data-target="tab-sides">Dodatki</button>
+                <button class="menu-tab" data-target="tab-drinks">Napoje</button>
+                <button class="menu-tab" data-target="tab-alcohol">Alkohole</button>
+            </div>
+
+            <!-- SMASH BURGERY -->
+            <div class="menu-grid active" id="tab-smash">
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">bestseller</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Classic Smash</span>
+                        <span class="menu-item-price">47 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, 2x czerwony cheddar, ogórek
+                        kiszony, autorski sos na bazie majonezu.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">ostre</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Ostry Smash</span>
+                        <span class="menu-item-price">47 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, 2x czerwony cheddar, ogórek
+                        kiszony, jalapeño, pikantny sos na bazie majonezu.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Oscypkowy Smash</span>
+                        <span class="menu-item-price">49 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, rukola, cebula, 2x oscypek,
+                        żurawina, sos majonezowy.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">BBQ Smash</span>
+                        <span class="menu-item-price">54 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, 2x czerwony cheddar, 2x bekon
+                        wołowy, ogórek kiszony, karmelizowana cebula, majonez + sos BBQ.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Ser Bekon Smash</span>
+                        <span class="menu-item-price">50 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, 2x czerwony cheddar, 2x bekon
+                        wołowy, ogórek kiszony, autorski sos majonezowy.</p>
+                </div>
+            </div>
+
+            <!-- SPECJAŁY AWANGARDY -->
+            <div class="menu-grid" id="tab-premium">
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">firmowy</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Avant-Garde Smash</span>
+                        <span class="menu-item-price">56 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Czarna maślana bułka, 2x 100g wołowiny smashed, 2x czerwony cheddar,
+                        placek ziemniaczany, ogórek kiszony, karmelizowana cebula, dymny sos majonezowo-musztardowy.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">premium</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Serowa Awangarda</span>
+                        <span class="menu-item-price">59 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Maślana bułka, 2x 100g wołowiny smashed, 3x czerwony cheddar, bekon
+                        wołowy, karmelizowana cebula, ogórek kiszony, podwójny sos serowy.</p>
+                </div>
+            </div>
+
+            <!-- BURGERY KLASYCZNE -->
+            <div class="menu-grid" id="tab-classic">
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Klasyk</span>
+                        <span class="menu-item-price">43 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Klasyczny burger wołowy z sałatą, pomidorem, cebulą i autorskim sosem.
+                        Prostota w najlepszym wydaniu.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Chicken Burger</span>
+                        <span class="menu-item-price">43 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Chrupiący panierowany filet z kurczaka, sałata, pomidor, ogórek kiszony,
+                        sos majonezowy.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">ostre</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Ostry Burger</span>
+                        <span class="menu-item-price">45 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Wołowina, cheddar, jalapeño, pikantny sos chili-majonezowy, sałata,
+                        pomidor.</p>
+                </div>
+            </div>
+
+            <!-- WEGETARIAŃSKIE / VEGAŃSKIE -->
+            <div class="menu-grid" id="tab-vege">
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge vege">vege</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Halloumi</span>
+                        <span class="menu-item-price">42 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Biała maślana bułka, halloumi, pomidor, ogórek zielony, rukola, cebula,
+                        sos autorski.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge vege">vege</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Vege</span>
+                        <span class="menu-item-price">45 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Biała maślana bułka, warzywny kotlet, pomidor, ogórek zielony, rukola,
+                        cebula, sos BBQ + vege majo.</p>
+                </div>
+            </div>
+
+            <!-- DODATKI -->
+            <div class="menu-grid" id="tab-sides">
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Frytki Extra Chrupiące + Sos</span>
+                        <span class="menu-item-price">17 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Frytki Twistery + Sos</span>
+                        <span class="menu-item-price">24 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Frytki z Batatów + Sos</span>
+                        <span class="menu-item-price">25 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Nachosy + Sos Serowy</span>
+                        <span class="menu-item-price">18 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Krążki Cebulowe w Panko + Sos</span>
+                        <span class="menu-item-price">18 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Oscypek 2 szt. + Żurawina</span>
+                        <span class="menu-item-price">19 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Camembert Bites 6 szt. + Żurawina</span>
+                        <span class="menu-item-price">19 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Camembert Bites 10 szt. + Żurawina</span>
+                        <span class="menu-item-price">27 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Stripsy z Kurczaka 3 szt. + Sos</span>
+                        <span class="menu-item-price">24 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Stripsy z Kurczaka 5 szt. + Sos</span>
+                        <span class="menu-item-price">28 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Dodatkowy Sos</span>
+                        <span class="menu-item-price">4 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Ketchup, majo, sriracha, sriracha-majo, czosnkowy, BBQ.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Sos Serowy</span>
+                        <span class="menu-item-price">8 / 12 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Mały / Duży.</p>
+                </div>
+            </div>
+
+            <!-- NAPOJE -->
+            <div class="menu-grid" id="tab-drinks">
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">zimne</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Coca Cola / Coca Cola Zero</span>
+                        <span class="menu-item-price">10 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Napój w szkle (butelka zwrotna).</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Sprite / Fanta / Kinley / Cappy</span>
+                        <span class="menu-item-price">10 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Fuze Tea</span>
+                        <span class="menu-item-price">11 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Monster</span>
+                        <span class="menu-item-price">16 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Lemoniada 0,5L / 1L</span>
+                        <span class="menu-item-price">12 / 34 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Limona, kwiat czarnego bzu.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Woda Niegazowana / Gazowana</span>
+                        <span class="menu-item-price">8 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">ciepłe</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Espresso</span>
+                        <span class="menu-item-price">12 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Kawa Czarna</span>
+                        <span class="menu-item-price">14 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Cappuccino</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Latte</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Herbata Richmont</span>
+                        <span class="menu-item-price">14 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Smaki do wyboru w karcie herbat.</p>
+                </div>
+            </div>
+
+            <!-- ALKOHOLE -->
+            <div class="menu-grid" id="tab-alcohol">
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">drink</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Aperol Spritz</span>
+                        <span class="menu-item-price">29 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Hugo</span>
+                        <span class="menu-item-price">25 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Prosecco, syrop z czarnego bzu i limonki, woda.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Fiero Tonic</span>
+                        <span class="menu-item-price">28 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Martini Fiero, Tonic.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Purple Bianco</span>
+                        <span class="menu-item-price">35 zł</span>
+                    </div>
+                    <p class="menu-item-desc">Martini Bianco, Monster Ultra Violet, Kinley Purple.</p>
+                </div>
+                <div class="menu-item fade-in">
+                    <span class="menu-item-badge">piwo / wino</span>
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Litovel (Lane) 0,3L / 0,5L</span>
+                        <span class="menu-item-price">13 / 15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Prosecco Kieliszek</span>
+                        <span class="menu-item-price">17 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Litovel Free Pomelo 0,5L</span>
+                        <span class="menu-item-price">14 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Litovel Free Cerny Citron 0,5L</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Bernard Free Grapefruit 0,5L</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Bernard Free Śliwka 0,5L</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Litovel Cerny Citron 0,5L</span>
+                        <span class="menu-item-price">15 zł</span>
+                    </div>
+                </div>
+                <div class="menu-item fade-in">
+                    <div class="menu-item-header">
+                        <span class="menu-item-name">Browar Bury Marakuja 0,5L</span>
+                        <span class="menu-item-price">19 zł</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image fade-in">
+                    <img src="images/hero.png" alt="Awangarda Burger & More - wnętrze restauracji">
+                </div>
+                <div class="about-text fade-in">
+                    <h2>Burgery z <span>charakterem</span></h2>
+                    <p>Awangarda Burger &amp; More to autorski koncept burgerowy, który pojawił się na kulinarnej mapie
+                        Jaworzna w <strong>lipcu 2025 roku</strong>. Powstaliśmy z pasji do doskonałego smash burgera —
+                        takiego, w którym każdy składnik ma znaczenie.</p>
+                    <p>Nasze burgery to połączenie klasycznych technik smash z awangardowym podejściem do smaków.
+                        Używamy wyłącznie świeżej wołowiny, ręcznie wyrabianej każdego dnia, a bułki dostarczamy z
+                        lokalnej piekarni rzemieślniczej.</p>
+                    <p>Wierzymy, że burger może być czymś więcej niż fast foodem — może być doświadczeniem kulinarnym.
+                        Dlatego każdy nasz przepis jest starannie przemyślany i testowany, zanim trafi na menu.</p>
+                    <div class="about-stats">
+                        <div class="stat">
+                            <div class="num">2025</div>
+                            <div class="label">Rok założenia</div>
+                        </div>
+                        <div class="stat">
+                            <div class="num">100%</div>
+                            <div class="label">Świeża wołowina</div>
+                        </div>
+                        <div class="stat">
+                            <div class="num">12+</div>
+                            <div class="label">Pozycji w menu</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- REVIEWS -->
+    <section class="section reviews-section" id="reviews">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Opinie Gości</h2>
+                <div class="line"></div>
+                <p>Sprawdź, co mówią o nas nasi goście na Google Maps.</p>
+            </div>
+            <div class="google-rating fade-in">
+                <span class="rating-num">4.8</span>
+                <span class="rating-stars">★★★★★</span>
+                <span class="rating-count">Google Maps</span>
+            </div>
+        </div>
+        <div class="reviews-track">
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Najlepsze smash burgery w Jaworznie! Classic Smash to absolutny strzał w
+                    dziesiątkę. Mięso idealnie smashed, ser pięknie roztopiony. Wracam regularnie!"</p>
+                <div class="review-author">
+                    <div class="review-avatar">M</div>
+                    <div class="review-author-info">
+                        <div class="rn">Marcin K.</div>
+                        <div class="rs">2 miesiące temu</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Avant-Garde Smash na czarnej bułce — genialne! Dymny sos majonezowo-musztardowy
+                    robi robotę. Widać, że właściciele naprawdę kochają to, co robią."</p>
+                <div class="review-author">
+                    <div class="review-avatar">A</div>
+                    <div class="review-author-info">
+                        <div class="rn">Anna W.</div>
+                        <div class="rs">miesiąc temu</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Nareszcie porządne burgery w Jaworznie! Frytki extra chrupiące są uzależniające,
+                    a BBQ Smash z bekonem wołowym to czysty sztos. Polecam każdemu!"</p>
+                <div class="review-author">
+                    <div class="review-avatar">P</div>
+                    <div class="review-author-info">
+                        <div class="rn">Paweł D.</div>
+                        <div class="rs">3 tygodnie temu</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Oscypkowy Smash to coś niesamowitego — oscypek, żurawina i rukola w burgerze?
+                    Brzmi dziwnie, smakuje genialnie. Świetna obsługa, przyjemne miejsce."</p>
+                <div class="review-author">
+                    <div class="review-avatar">K</div>
+                    <div class="review-author-info">
+                        <div class="rn">Katarzyna L.</div>
+                        <div class="rs">2 tygodnie temu</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Byłem sceptyczny wobec nowego miejsca, ale po pierwszym kęsie Classic Smash
+                    byłem przekonany. Jakość mięsa na najwyższym poziomie, porcje uczciwe."</p>
+                <div class="review-author">
+                    <div class="review-avatar">T</div>
+                    <div class="review-author-info">
+                        <div class="rn">Tomasz R.</div>
+                        <div class="rs">miesiąc temu</div>
+                    </div>
+                </div>
+            </div>
+            <div class="review-card">
+                <div class="review-stars">★★★★★</div>
+                <p class="review-text">"Serowa Awangarda to absolutny must-try! Potrójny cheddar, bekon, karmelizowana
+                    cebula — każdy element idealnie ze sobą współgra. Najlepszy burger jaki jadłam."</p>
+                <div class="review-author">
+                    <div class="review-avatar">E</div>
+                    <div class="review-author-info">
+                        <div class="rn">Ewa M.</div>
+                        <div class="rs">tydzień temu</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT BAR -->
+    <section id="contact">
+        <div class="contact-bar fade-in">
+            <a href="https://www.facebook.com/profile.php?id=61576652498156" target="_blank" rel="noopener"
+                class="contact-item">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z" />
+                </svg>
+                Facebook
+            </a>
+            <a href="tel:+48000000000" class="contact-item">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.72 11.72 0 003.66.58 1 1 0 011 1v3.6a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.6a1 1 0 011 1 11.72 11.72 0 00.58 3.66 1 1 0 01-.24 1.01l-2.32 2.12z" />
+                </svg>
+                Zadzwoń
+            </a>
+            <a href="https://maps.google.com/?q=Awangarda+Burger+More+Jaworzno" target="_blank" rel="noopener"
+                class="contact-item">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5a2.5 2.5 0 110-5 2.5 2.5 0 010 5z" />
+                </svg>
+                Google Maps
+            </a>
+            <a href="https://www.pyszne.pl/menu/awangarda-burger-and-more" target="_blank" rel="noopener"
+                class="contact-item">
+                <svg viewBox="0 0 24 24">
+                    <path
+                        d="M1 21.98c0 .56.45 1.01 1.01 1.01H9V13H1v8.98zM15 13v10.01h6.99c.56 0 1.01-.45 1.01-1.01V13h-8zm6.84-8.21a.991.991 0 00-.19-1.38c-1.33-.97-3.57-1.06-5.04.2C15.65 2.33 13.85 2 12 2s-3.65.33-4.61 1.61c-1.47-1.26-3.71-1.17-5.04-.2-.38.27-.51.8-.24 1.18l2.05 2.89H1v4.53h10V2.81h2v9.2h10V7.48h-3.21l2.05-2.69z" />
+                </svg>
+                Pyszne.pl
+            </a>
+        </div>
+    </section>
+
+    <!-- MAP -->
+    <div class="map-section">
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2554.0000620945048!2d19.274355576542362!3d50.1985297715451!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4716c304dbe82ec3%3A0xe4374e52a3fc746!2sAWANGARDA%20BURGER%20%26%20MORE!5e0!3m2!1sen!2spl!4v1778145681509!5m2!1sen!2spl"
+            allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+            title="Lokalizacja Awangarda Burger"></iframe>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="logo">
+                        <img src="images/logo-bull.png" alt="Awangarda Bull" class="logo-bull-img">
+                        <div class="logo-text-group">
+                            <span class="logo-name">AWANGARDA</span>
+                            <span class="logo-sub">&#8212; Burger &amp; More &#8212;</span>
+                        </div>
+                    </a>
+                    <p>Autorskie smash burgery w Jaworznie. Świeże składniki, unikalne smaki, pasja do gotowania od
+                        lipca 2025.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Godziny otwarcia</h4>
+                    <ul>
+                        <li>Poniedziałek: Zamknięte</li>
+                        <li>Wtorek – Niedziela</li>
+                        <li>11:00 – 20:00</li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Znajdź nas</h4>
+                    <ul>
+                        <li><a href="https://www.facebook.com/profile.php?id=61576652498156" target="_blank"
+                                rel="noopener">Facebook</a></li>
+                        <li><a href="https://maps.google.com/?q=Awangarda+Burger+More+Jaworzno" target="_blank"
+                                rel="noopener">Google Maps</a></li>
+                        <li><a href="https://www.pyszne.pl/menu/awangarda-burger-and-more" target="_blank"
+                                rel="noopener">Pyszne.pl</a></li>
+                        <li><a href="tel:+48000000000">Telefon</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Awangarda Burger &amp; More. Wszystkie prawa zastrzeżone.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
